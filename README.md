@@ -19,6 +19,7 @@ Manual measurement of retroreflectivity of traffic signs, pavement markings, and
 ## ScreenShots:
 <img width="600px" height="auto" alt="Screenshot 2026-04-23 181751" src="https://github.com/user-attachments/assets/632c8ad7-bd03-4a92-8bef-411a926f49cf" />
 <img width="600px" height="auto" alt="Screenshot 2026-04-23 172143" src="https://github.com/user-attachments/assets/76a22fec-f240-46bb-ae14-f543a9e47a0e" />
+<img width="600px" height="auto" alt="Screenshot 2026-04-23 172114" src="https://github.com/user-attachments/assets/44024ec4-2da2-4c8d-bb96-02b71487293d" />
 
 
 ## ✅ What Is Actually Working (Fully Functional)
