@@ -1,0 +1,9 @@
+[33m825f8b6[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m)[m HEAD@{0}: reset: moving to origin/main
+[33m02aaa10[m HEAD@{1}: commit: Remove API key and update project
+[33mb52e4e1[m HEAD@{2}: reset: moving to HEAD
+[33mb52e4e1[m HEAD@{3}: reset: moving to HEAD~1
+[33macea162[m HEAD@{4}: commit: removed api keys
+[33mb52e4e1[m HEAD@{5}: commit: your descriptive commit message here
+[33m972a598[m HEAD@{6}: commit: Full ReflectoScan AI with DriveScan, predictions, seeding
+[33m825f8b6[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m)[m HEAD@{7}: Branch: renamed refs/heads/master to refs/heads/main
+[33m825f8b6[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m)[m HEAD@{9}: commit (initial): first commit
